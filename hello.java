@@ -1,6 +1,8 @@
 public class hello {
       public static void main(String[] args) {
-      
-        System.out.println("hello github");
+        int age=20;
+        String name ="Lakshya bhardwaj";
+        System.out.println(age+"hello");
+        System.out.println(name);
     }
 }
